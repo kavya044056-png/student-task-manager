@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <p class="eyebrow">STUDENT PRODUCTIVITY</p>
+      <h1>Student Task Manager</h1>
+      <p>Organise your study tasks, track progress, and stay on top of deadlines.</p>
+    </header>
+    <section class="panel">
+      <h2>Add a task</h2>
+      <form id="task-form">
+        <input id="task-input" type="text" placeholder="Enter a task..." maxlength="100" required>
+        <input id="date-input" type="date" aria-label="Due date">
+        <button type="submit" id="submit-btn">Add Task</button>
+      </form>
+      <p id="form-message" class="message" role="status"></p>
+    </section>
+    <section class="task-section">
+      <div class="section-heading">
+        <div><h2>Your tasks</h2><p id="task-count">0 tasks</p></div>
+        <select id="filter-select" aria-label="Filter tasks">
+          <option value="all">All tasks</option><option value="active">Pending</option><option value="completed">Completed</option>
+        </select>
+      </div>
+      <ul id="task-list" class="task-list"></ul>
+      <p id="empty-state" class="empty-state">No tasks yet. Add your first task above!</p>
+    </section>
+    <footer>Tasks are saved in this browser using local storage.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
